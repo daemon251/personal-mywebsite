@@ -498,10 +498,6 @@ a:hover {
     to {background-position: 100%}
 }
 
-@keyframes rainbow-color {
-
-}
-
 .text-styled {
     background: url('data/img/text/patternGif.gif'); 
     filter: hue-rotate(var(--hue-rotate)) brightness(var(--value)) saturate(var(--saturate));
@@ -513,7 +509,7 @@ a:hover {
     /*font-weight: bold;*/
     /*STILL BAD FIX TIHS */
     padding-left: 0px; /*for some reason, required so that stuff doesnt get cut off was: 2*/
-    padding-right: 2px; /*for consistency I guess*/
+    padding-right: 0px; /*for consistency I guess EDIT: was 2px*/
     display:inline-block; /*makes transform work properly*/
     transform: translate(-1px, 0px); /*undoes padding was:0*/
     text-shadow: 0px 0px 8px #ff5500ff !important;
